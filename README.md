@@ -493,3 +493,11 @@ Trying to load the model directly from the local cache, if it exists.
 
 <p align="center"><strong>关注公众号 江湖事真有趣</strong></p>
 <p align="center">本公众号只作为本人的额外联系方式，不作为知识分享</p>
+
+## 赞赏
+
+<p align="center">
+  <img src="docs/readme-assets/alipay-appreciation.jpg" alt="支付宝赞赏二维码" width="280" />
+</p>
+
+<p align="center">您的赞赏是我更新的最大动力</p>
