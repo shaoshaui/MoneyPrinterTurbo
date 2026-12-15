@@ -12,9 +12,7 @@
 
 </div>
 
-## GPT Plus / Pro 订阅渠道
-
-<img src="docs/readme-assets/subscription-channel-red.png" alt="最近不少同学问 GPT Plus/Pro 怎么开更划算。分享一个自己在用的渠道：Potamos AI 商城。 GPT Plus $20 渠道价 ¥125，Pro $100 渠道价 ¥640，自动发货，库存实时更新，质保30天，掉订阅按天退差价。 走我的通道还能再省：Plus 减 2~3 元，Pro 减 5 元，支持咸鱼下单，有平台担保，售后更放心。 建议别碰来路不明的低价黑卡，避免封号或掉订阅。需要下单或咨询，请在咸鱼搜索「无锡五百万」。 学生想赚零花钱也可以联系我 推荐同学下单，优惠差价直接转你的利润。目前暂时没有推荐链接 但是只要推荐同学来利润就能兑现。" width="700" />
+**最近不少同学问 GPT Plus/Pro 怎么开更划算。可以在咸鱼搜索无锡五百万。**
 
 <p>
   <img src="docs/readme-assets/potamos-ai.png" alt="Potamos AI 商城商品截图" width="520" />
