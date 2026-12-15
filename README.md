@@ -6,15 +6,9 @@
 
 只需提供视频<b>主题</b>或<b>关键词</b>，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。
 
-[![Version](https://img.shields.io/github/v/release/harry0703/MoneyPrinterTurbo?color=blue&label=version)](https://github.com/harry0703/MoneyPrinterTurbo/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest)
 [![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Downloads](https://img.shields.io/github/downloads/harry0703/MoneyPrinterTurbo/total)](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest)
 
-<a href="https://trendshift.io/repositories/8731" target="_blank"><img src="https://trendshift.io/api/badge/repositories/8731" alt="harry0703%2FMoneyPrinterTurbo | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-<a href="https://www.star-history.com/harry0703/moneyprinterturbo"><img src="https://api.star-history.com/badge?repo=harry0703/MoneyPrinterTurbo" alt="Star History Rank" style="height: 55px;" height="55"/></a>
-
-简体中文 | [English](README-en.md) | [日本語](README-ja.md) | [版本发布](https://github.com/harry0703/MoneyPrinterTurbo/releases) | [问题反馈](https://github.com/harry0703/MoneyPrinterTurbo/issues)
+简体中文 | [English](README-en.md) | [日本語](README-ja.md)
 
 </div>
 
@@ -27,218 +21,6 @@
 <h4 align="center">API</h4>
 
 ![](docs/api.jpg)
-
----
-
-## 特别感谢 ❤️
-
-<div align="center">
-  <a href="https://platform.kimi.com?track_id=track-6eec1e56a4494e52adcaebbcbbefce59&aff=moneyprinterturbo" target="_blank"><img src="docs/sponsors/kimi-k3.1-pro-banner-zh.webp" alt="Kimi 赞助 MoneyPrinterTurbo" width="100%"></a>
-</div>
-
-感谢 [Kimi](https://platform.kimi.com?track_id=track-6eec1e56a4494e52adcaebbcbbefce59&aff=moneyprinterturbo) 赞助本项目！[Kimi K3.1 Pro](https://www.kimi.com/blog/kimi-k3?aff=moneyprinterturbo) 是 Moonshot AI 迄今能力最强的 3T 级开放权重模型，拥有原生视觉能力与 100 万 Token 上下文，在知识工作、推理和长周期任务中展现前沿性能。在 MoneyPrinterTurbo 中，K3.1 Pro 能直接驱动视频创作，不仅撰写视频文案，还会提炼素材搜索关键词、决定成片画面；对内容理解越准确，匹配到的素材就越贴题。
-
-**MoneyPrinterTurbo 用户专属优惠：新用户通过专属链接注册，首次成功充值可获充值金额 10% 的 API 额度。活动截至 2026 年 12 月 31 日。前往 Kimi 开放平台（[中文站](https://platform.kimi.com?track_id=track-6eec1e56a4494e52adcaebbcbbefce59&aff=moneyprinterturbo)｜[Global](https://platform.kimi.ai?track_id=track-9e3b711aa2594e378f6fe5b8de718a76&aff=moneyprinterturbo)）体验 API。**
-<br>
-
-<table align="center">
-  <tr>
-    <td align="center" width="120">
-      <a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=MoneyPrinterTurbo"><img src="docs/sponsors/volcengine-logo.svg" alt="火山引擎" height="32"></a><br>
-      <a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=MoneyPrinterTurbo"><strong>火山引擎</strong></a>
-    </td>
-    <td align="left">
-      感谢字节火山引擎赞助本项目！火山方舟 Agent/Coding Plan 国模套餐<strong>首购 9.9</strong>，支持 GLM-5.3、Kimi-K3、DeepSeek、MiniMax、Doubao 等，注册免费领 <strong>2500w Token</strong>，统一 API，适配编码与智能体开发。<a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=MoneyPrinterTurbo">立即前往</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://go.apimart.ai/gh-moneyprinterturbo"><img src="docs/sponsors/apimart-logo.png" alt="APIMart" width="100"></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://go.apimart.ai/gh-moneyprinterturbo">APIMart</a> 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，<strong>GPT-Image-2 低至 &#36;0.006/张，1 美元可出图 160+ 张</strong>。<strong>图片、视频一套异步 API 通吃，换模型不改代码</strong>；提交任务拿 ID，通过轮询或回调获取结果，支持万张级批量生成。按量付费、无月费，通过<a href="https://go.apimart.ai/gh-moneyprinterturbo">此注册链接</a>注册即可开用。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://metaso.cn/minimax-h3/?s=MPT"><img src="docs/sponsors/metaso-logo.png" alt="秘塔科技" width="100"></a><br>
-      <a href="https://metaso.cn/minimax-h3/?s=MPT"><strong>秘塔科技</strong></a>
-    </td>
-    <td align="left">
-      <strong>视频生成 API｜秘塔科技</strong><br>
-      <strong>【MiniMax H3】视频生成 1 分钱一秒</strong>，我们准备了 8,000 张 GPU 支撑服务：<br>
-      <strong>768P 低至 0.01 元/秒，1080P 低至 0.016 元/秒。</strong><br>
-      支持直出 30 秒视频，API 兼容 OpenAI 协议，支持 ComfyUI，比本地部署还便宜。<br>
-      <strong>【HappyWan】限时折扣：5.8 折！</strong><br>
-      🎁 通过 <a href="https://metaso.cn/minimax-h3/?s=MPT">MoneyPrinterTurbo 专属链接注册</a>，即可领取赠送额度及专属优惠。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://modelgo.ai/?utm_source=moneyprinterturbo&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=moneyprinterturbo&amp;ad_group_id=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/modelgo-logo-dark.svg"><img src="docs/sponsors/modelgo-logo-light.svg" alt="ModelGo" width="120"></picture></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://modelgo.ai/?utm_source=moneyprinterturbo&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=moneyprinterturbo&amp;ad_group_id=readme">ModelGo</a> 赞助本项目！写脚本、做封面、生成视频素材，<strong>一个 API Key 调用多款 AI 模型</strong>。<br>
-      🎬 <strong>生成原创视频画面。</strong>支持 Seedance 2.5、Seedance 2.0 Mini、MiniMax H3、Veo 3.1、HeyGen、MAGI 等主流视频生成模型，可根据创作需要生成短视频素材。<br>
-      ✍️ <strong>脚本和封面一起准备。</strong>用 DeepSeek、Kimi、Gemini、GPT 撰写视频文案，用 GPT、NanoBanana、Seedream 生成封面配图。<br>
-      💰 <strong>批量创作，成本看得见。</strong>Seedance 2.0 Mini 限时 <strong>3.2 折</strong>，720P 视频素材约 <strong>0.16 元/秒</strong>，5 秒约 <strong>0.80 元</strong>。<br>
-      🎁 <strong>新用户充值最高赠 25 美金</strong> 👉 <a href="https://modelgo.ai/?utm_source=moneyprinterturbo&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=moneyprinterturbo&amp;ad_group_id=readme">查看模型价格，立即使用</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://modelflare.dev/?utm_source=github&amp;utm_campaign=moneyprinterturbo"><img src="docs/sponsors/modelflare-logo.png" alt="Modelflare" width="120"></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://modelflare.dev/?utm_source=github&amp;utm_campaign=moneyprinterturbo">Modelflare</a> 赞助本项目！Modelflare 由美国 Havenbyte LLC 运营，提供稳定、低成本的 AI API 服务，支持 GPT、Claude、Gemini、Grok 等主流模型及常用兼容协议，并提供 40 多种图像与视频模型，支持中国大陆商务合作。<br>
-      <strong>缓存命中保障</strong>：指定的 OpenAI 价格优先、稳定和高级分组，每日缓存命中率保障分别为 <strong>65%、75% 和 85%</strong>。符合条件的请求若未达到目标，平台会补偿差额，结算后可在用量看板查看。<br>
-      <strong>充值优惠</strong>：单笔充值满 <strong>20 美元</strong>可解锁 GPT 特惠分组（计费倍率 0.015），单笔充值满 <strong>50 美元</strong>可解锁 Claude 特惠分组（计费倍率 0.03）。<a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=moneyprinterturbo">通过专属链接注册</a>即可参与。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://infistar.cc/register?aff=6T4EYXP2&amp;ref_source=link"><img src="docs/sponsors/infistar-logo.svg" alt="Infistar.cc 无限星河" height="56"></a><br>
-      <a href="https://infistar.cc/register?aff=6T4EYXP2&amp;ref_source=link"><strong>Infistar.cc 无限星河</strong></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://infistar.cc/register?aff=6T4EYXP2&amp;ref_source=link">Infistar.cc 无限星河</a> 赞助本项目！Infistar.cc 提供高性价比的大模型 API 服务：大模型低至<strong>官方 0.1 折</strong>，AI 生图低至 <strong>¥0.06/张</strong>。<br>
-      <strong>一个 API Key，覆盖文案、图片与视频创作</strong>，支持 GPT、Claude、Gemini、DeepSeek、通义千问、可灵等主流模型，无需分组。<br>
-      <strong>全模型支持验真</strong>，价格透明，正规备案，人民币实时计费，<strong>支持对公发票</strong>。<br>
-      🎁 MPT 专属福利：通过<a href="https://infistar.cc/register?aff=6T4EYXP2&amp;ref_source=link">专属链接注册</a>即送 <strong>&#36;5 体验额度</strong>，并享首充特惠。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://ofox.ai/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_content=moneyprinterturbo"><img src="docs/sponsors/ofox-logo.svg" alt="OfoxAI" width="120"></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://ofox.ai/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_content=moneyprinterturbo">OfoxAI</a> 赞助本项目！MoneyPrinterTurbo 已集成 Ofox 多模型文生视频，配置 API Key 即可使用。Seedance、MiniMax H3、Wan 生成视频素材，GPT Image 2.5、Seedream 制作封面配图，GPT、Claude、Gemini、DeepSeek 打磨脚本、辅助开发。<strong>一个 Key，文本、图像、视频共用余额</strong>；提供 OpenAI 兼容接口及 Anthropic、Gemini 原生接口。<strong>按量付费、价格公开、官方渠道接入，稳定高速不限量</strong>，前往 <a href="https://ofox.ai/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_content=moneyprinterturbo">OfoxAI 查看模型与价格</a>。<br>
-      用 GPT 写视频脚本？12 月 31 日前，<a href="https://ofox.ai/promo/gpt-api-december-2026?model=openai%2Fgpt-6.2-sol&amp;utm_source=github&amp;utm_medium=sponsorship&amp;utm_content=moneyprinterturbo">查看 GPT-6.2 Sol 的适用优惠价</a>。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://www.shengsuanyun.com/?from=CH_XUQ4OTSK"><img src="docs/sponsors/shengsuanyun-logo.jpg" alt="胜算云" height="56"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=CH_XUQ4OTSK"><strong>胜算云</strong></a>
-    </td>
-    <td align="left">
-      感谢<a href="https://www.shengsuanyun.com/?from=CH_XUQ4OTSK">胜算云</a>对本项目的赞助！胜算云是面向 AI 原生团队的模型 API 聚合平台，汇集 Claude、ChatGPT、Gemini 等海内外大语言模型及多媒体模型，支持统一接入与按量调用。<br>
-      平台坚持合规 API 服务，杜绝逆向工程和资源稀释。此外平台提供企业级定制网关，包括团队成本与权限管理、智能路由、安全防护及 BYOK 密钥托管，并提供发票服务。<br>
-      🎁新用户通过<a href="https://www.shengsuanyun.com/?from=CH_XUQ4OTSK">此链接</a>注册，即可领取 10 元 Token 体验额度。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://www.ucloud.cn/site/active/astraflow?ytag=geo_waituo_Money"><img src="docs/sponsors/astraflow-logo.png" alt="星图 AstraFlow" height="56"></a><br>
-      <a href="https://www.ucloud.cn/site/active/astraflow?ytag=geo_waituo_Money"><strong>星图 AstraFlow</strong></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://www.ucloud.cn/site/active/astraflow?ytag=geo_waituo_Money">星图 AstraFlow</a> 赞助本项目！<a href="https://f.howxm.com/xs/u/HVFW5X8EIYV1">点击领取 50 元算力金</a><br>
-      🎬 <strong>视频模型一站式调用</strong>：聚合 MiniMax-H3，Seedance-2.5 等主流视频生成模型，文案生成 + 视频生成一个平台全搞定，无需多端注册、多处对接<br>
-      🚀 <strong>200+ 大模型一键调用，新模型当日上架</strong>：聚合 DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3 等 200+ 主流大模型，新模型上线当天即可接入<br>
-      ✅  <strong>企业接入</strong>：完成企业认证后，如有前沿模型的需求接入需求，可联系平台咨询具体事项<br>
-      💰 <strong>UCloud 上市公司出品，调用计费透明可控</strong>：按 Key 级别计费，调用明细全程可查<br>
-      🎁 <strong>MoneyPrinterTurbo 用户专属福利</strong>：通过<a href="https://www.ucloud.cn/site/active/astraflow?ytag=geo_waituo_Money">专属推广链接</a>注册，即享新用户赠送额度，开箱即用！
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://www.runninghub.ai/call-api?source=github"><img src="docs/sponsors/runninghub-logo.png" alt="RunningHub" width="56"></a><br>
-      <a href="https://www.runninghub.ai/call-api?source=github">RunningHub API</a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://www.runninghub.ai/call-api?source=github">RunningHub API</a> 赞助本项目！<br>
-      • Seedance 满血版 API 接入<strong>全网骨折价</strong>，在线工具低至 <strong>0.15元/秒</strong>，节省 <strong>60%-80%成本</strong>！<br>
-      • 超稳定高并发高<strong>折扣</strong>，随用随充按需弹性付费，不捆绑不排队不抽卡<br>
-      • 无限画布、ComfyUI、Agent 等在线工具从剧本到成片全链路制作<br>
-      • 一站式接入LLM API、多模态API、工作流API、Al应用<br>
-      • 400+ 主流模型（<strong>支持国际版权限</strong>）8000+版本<strong>任选</strong><br>
-      • 数千家企业信赖，<strong>500万C端月活</strong>验证<br>
-      折扣与免费测试可联系 <a href="mailto:zhenyuedong@haima.me">zhenyuedong@haima.me</a>，或<a href="https://www.runninghub.ai/call-api?source=github">查看模型与接口</a>。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://www.openlux.ai/register?channel=c_rejpjkhg"><img src="docs/sponsors/openlux-logo.png" alt="OpenLux" width="100"></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://www.openlux.ai/register?channel=c_rejpjkhg">OpenLux</a> 对本项目的赞助！<br>OpenLux 是一个面向企业的<strong>一站式 AI 聚合平台</strong>，汇集全球各大厂商主流大模型，平台提供高效、稳定的服务与及时的技术支持。Claude、OpenAI、Gemini 系列模型基准折扣分别低至<strong>官方的 0.882 折、0.4 折和 0.8 折</strong>。<br>
-      MoneyPrinterTurbo 用户还可享受专属福利：通过专属链接注册，充值<strong>最高可享 7.5% 优惠</strong>！<br>
-      <a href="https://www.openlux.ai/register?channel=c_rejpjkhg">立即体验 OpenLux →</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://link.bach.art/4iW1qZL"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/video-rebirth-logo-dark.svg"><img src="docs/sponsors/video-rebirth-logo-light.svg" alt="Video Rebirth" height="56"></picture></a><br>
-      <a href="https://link.bach.art/4iW1qZL"><strong>Video Rebirth</strong></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://link.bach.art/4iW1qZL">Video Rebirth</a> 赞助本项目！Video Rebirth 打造面向生产的工业级视频模型 <strong>BACH</strong>。<strong>BACH1.0 Pro 于 2026 年 10 月位列 Artificial Analysis 图生视频排行榜第 2 名</strong>。<br>
-      同时开源 HyperFlow 系列，<strong>HyperFlow H3 Flash 发布六天内下载量突破 50 万次</strong>。视频生成价格低至 <strong>&#36;0.03/秒起</strong>。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://www.aigei.com/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh_logo"><img src="docs/sponsors/aigei-logo.png" alt="爱给网" width="112"></a><br>
-      <a href="https://www.aigei.com/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh_brand"><strong>爱给网</strong></a>
-    </td>
-    <td align="left">
-      感谢<a href="https://www.aigei.com/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh_thanks">爱给网</a>对本项目的支持与赞助！爱给网是<strong>一站式数字创意素材平台</strong>，汇集音效、配乐、视频、图片、3D 模型及游戏素材，覆盖短视频制作、影视后期、游戏开发和设计创作。从视频画面、背景配乐到场景音效，为创作提供丰富选择。<br>
-      爱给开放平台支持 <strong>REST API 与 MCP 接入</strong>，提供音效、配乐、视频和图片的搜索、筛选及文件获取能力，方便接入自动化视频制作、程序化剪辑和 AI 创作工作流，减少手动查找与整理素材的步骤。<br>
-      🎁 <strong>搜索与详情查询免费</strong>，支持游客及登录用户下载，并提供<strong>免费下载额度</strong>。具体额度、费用及素材授权范围以平台说明为准。<br>
-      👉 <a href="https://www.aigei.com/open?utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh_open_platform">立即体验爱给开放平台</a> · <a href="https://www.aigei.com/?utm_source=github&amp;utm_medium=sponsorship&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh_asset_library">浏览爱给素材库</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://hiapi.ai/invite/mpt?utm_source=github&amp;utm_medium=sponsor&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh"><img src="docs/sponsors/hiapi-logo.svg" alt="HiAPI" width="120"></a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://hiapi.ai/invite/mpt?utm_source=github&amp;utm_medium=sponsor&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh">HiAPI</a> 赞助本项目！想给视频加上 AI 生成的画面？HiAPI 汇集 <strong>Seedance、Kling、Veo、Grok Imagine、Wan、海螺、Vidu</strong> 等主流视频模型，支持文生视频和图生视频。<strong>按秒计费，Grok Imagine 720p 低至 &#36;0.0214/秒</strong>。写脚本的文本模型、做封面的图片模型也能用同一个 API 密钥调用。<br>
-      <strong>任务失败退还预扣额度</strong>，按量付费，没有月费。<br>
-      🎁 通过 <a href="https://hiapi.ai/invite/mpt?utm_source=github&amp;utm_medium=sponsor&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh">MoneyPrinterTurbo 专属链接</a>注册，新用户赠 200 积分，<strong>首充最高加赠 12%</strong>（封顶 &#36;12）。👉 <a href="https://hiapi.ai/invite/mpt?utm_source=github&amp;utm_medium=sponsor&amp;utm_campaign=moneyprinterturbo&amp;utm_content=readme_zh">查看视频模型价格</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://reccloud.cn"><img src="docs/sponsors/reccloud-logo.svg" alt="录咖" height="36"></a><br>
-      <a href="https://reccloud.cn">录咖 AI</a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://reccloud.cn">录咖（AI 智能多媒体服务平台）</a> 基于本项目提供免费的 <strong>AI 视频生成器</strong>，无需部署，在线即可使用，对新手更加友好。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://picwish.cn"><img src="docs/sponsors/picwish-logo.svg" alt="佐糖" height="36"></a><br>
-      <a href="https://picwish.cn">佐糖</a>
-    </td>
-    <td align="left">
-      感谢 <a href="https://picwish.cn">佐糖</a> 对本项目的支持与赞助！佐糖提供丰富的<strong>在线图像处理工具</strong>，操作简单，帮助用户轻松完成各类图片处理。
-    </td>
-  </tr>
-</table>
-
-## 作者的另一个开源项目：MangoDisk ⭐
-
-<p align="left">
-  <strong>面向 macOS、Windows 和 Linux 的开源磁盘清理、空间分析与系统优化工具</strong><br>
-  一站式清理缓存、大文件、重复文件和应用残留，并提供磁盘空间分析、应用卸载、启动项管理、系统优化与维护
-</p>
-
-<p align="left">
-  <a href="https://mangodisk.app/zh">访问 MangoDisk 官网</a> · <a href="https://github.com/harry0703/MangoDisk">查看 GitHub 开源项目</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/harry0703/MangoDisk">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://assets.mangodisk.app/images/screenshots/zh/dark-01-deep-cleanup.jpg?ver=3.0.0">
-      <source media="(prefers-color-scheme: light)" srcset="https://assets.mangodisk.app/images/screenshots/zh/light-01-deep-cleanup.jpg?ver=3.0.0">
-      <img src="https://assets.mangodisk.app/images/screenshots/zh/light-01-deep-cleanup.jpg?ver=3.0.0" width="900" alt="MangoDisk 深度清理界面">
-    </picture>
-  </a>
-</p>
 
 ---
 
@@ -299,16 +81,16 @@
 
 <table width="100%">
 <tr>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=03-zh-portrait-city-morning.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/03-zh-portrait-city-morning.jpg" width="180" alt="城市醒来的时刻"></a><br><strong>城市醒来的时刻</strong><br>中文 · 14 秒</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=05-zh-portrait-clean-energy.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/05-zh-portrait-clean-energy.jpg" width="180" alt="清洁能源的未来"></a><br><strong>清洁能源的未来</strong><br>中文 · 24 秒</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=07-zh-portrait-space-exploration.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/07-zh-portrait-space-exploration.jpg" width="180" alt="为什么我们仍要探索太空"></a><br><strong>为什么我们仍要探索太空</strong><br>中文 · 27 秒</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=17-zh-portrait-seed-journey.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/17-zh-portrait-seed-journey.jpg" width="180" alt="一粒种子的旅程"></a><br><strong>一粒种子的旅程</strong><br>中文 · 44 秒</td>
+<td align="center" width="25%"><strong>城市醒来的时刻</strong><br>中文 · 14 秒</td>
+<td align="center" width="25%"><strong>清洁能源的未来</strong><br>中文 · 24 秒</td>
+<td align="center" width="25%"><strong>为什么我们仍要探索太空</strong><br>中文 · 27 秒</td>
+<td align="center" width="25%"><strong>一粒种子的旅程</strong><br>中文 · 44 秒</td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=09-en-portrait-future-robotics.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/09-en-portrait-future-robotics.jpg" width="180" alt="The Future of Everyday Robotics"></a><br><strong>The Future of Everyday Robotics</strong><br>English · 21 sec</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=11-en-portrait-small-habits.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/11-en-portrait-small-habits.jpg" width="180" alt="Small Habits, Lasting Change"></a><br><strong>Small Habits, Lasting Change</strong><br>English · 19 sec</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=13-en-portrait-creative-work.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/13-en-portrait-creative-work.jpg" width="180" alt="Making Space for Creative Work"></a><br><strong>Making Space for Creative Work</strong><br>English · 20 sec</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=15-en-portrait-coffee-science.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/15-en-portrait-coffee-science.jpg" width="180" alt="The Science Inside Coffee"></a><br><strong>The Science Inside Coffee</strong><br>English · 23 sec</td>
+<td align="center" width="25%"><strong>The Future of Everyday Robotics</strong><br>English · 21 sec</td>
+<td align="center" width="25%"><strong>Small Habits, Lasting Change</strong><br>English · 19 sec</td>
+<td align="center" width="25%"><strong>Making Space for Creative Work</strong><br>English · 20 sec</td>
+<td align="center" width="25%"><strong>The Science Inside Coffee</strong><br>English · 23 sec</td>
 </tr>
 </table>
 
@@ -316,16 +98,16 @@
 
 <table width="100%">
 <tr>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=02-zh-landscape-deep-ocean.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/02-zh-landscape-deep-ocean.jpg" width="280" alt="深海里的微光"></a><br><strong>深海里的微光</strong><br>中文 · 23 秒</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=04-zh-landscape-reading-power.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/04-zh-landscape-reading-power.jpg" width="280" alt="阅读如何塑造我们"></a><br><strong>阅读如何塑造我们</strong><br>中文 · 23 秒</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=06-zh-landscape-pour-over-coffee.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/06-zh-landscape-pour-over-coffee.jpg" width="280" alt="一杯手冲咖啡的细节"></a><br><strong>一杯手冲咖啡的细节</strong><br>中文 · 23 秒</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=08-zh-landscape-spring-journey.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/08-zh-landscape-spring-journey.jpg" width="280" alt="春天适合出发"></a><br><strong>春天适合出发</strong><br>中文 · 14 秒</td>
+<td align="center" width="25%"><strong>深海里的微光</strong><br>中文 · 23 秒</td>
+<td align="center" width="25%"><strong>阅读如何塑造我们</strong><br>中文 · 23 秒</td>
+<td align="center" width="25%"><strong>一杯手冲咖啡的细节</strong><br>中文 · 23 秒</td>
+<td align="center" width="25%"><strong>春天适合出发</strong><br>中文 · 14 秒</td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=10-en-landscape-ocean-conservation.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/10-en-landscape-ocean-conservation.jpg" width="280" alt="Why Ocean Conservation Matters"></a><br><strong>Why Ocean Conservation Matters</strong><br>English · 25 sec</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=14-en-landscape-sustainable-cities.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/14-en-landscape-sustainable-cities.jpg" width="280" alt="Designing More Sustainable Cities"></a><br><strong>Designing More Sustainable Cities</strong><br>English · 27 sec</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=16-en-landscape-mountain-perspective.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/16-en-landscape-mountain-perspective.jpg" width="280" alt="What Mountains Teach Us"></a><br><strong>What Mountains Teach Us</strong><br>English · 18 sec</td>
-<td align="center" width="25%"><a href="https://harry0703.github.io/mpt-assets/?video=18-en-landscape-history-of-flight.mp4"><img src="https://github.com/harry0703/mpt-assets/releases/download/assets/18-en-landscape-history-of-flight.jpg" width="280" alt="A Brief History of Human Flight"></a><br><strong>A Brief History of Human Flight</strong><br>English · 59 sec</td>
+<td align="center" width="25%"><strong>Why Ocean Conservation Matters</strong><br>English · 25 sec</td>
+<td align="center" width="25%"><strong>Designing More Sustainable Cities</strong><br>English · 27 sec</td>
+<td align="center" width="25%"><strong>What Mountains Teach Us</strong><br>English · 18 sec</td>
+<td align="center" width="25%"><strong>A Brief History of Human Flight</strong><br>English · 59 sec</td>
 </tr>
 </table>
 
@@ -348,40 +130,31 @@
 
 ### 推荐使用方式
 
-- 想直接在桌面使用：[下载桌面版](#下载桌面版)
 - 不想手动安装和配置：直接使用 AI Agent 生成视频
 - 已有 Python 环境，想直接安装使用：[通过 pip 安装官方包](#通过-pip-安装官方包)
 - 需要源码部署或二次开发：使用 `uv` 管理环境和依赖
 - 想要隔离运行环境：优先使用 Docker 部署
-
-### 下载桌面版
-
-| 系统                                 | 下载                                                                                                                                | 启动方式                                                  |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| macOS 14 或更新版本（Apple Silicon） | [下载 ARM64 ZIP](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest/download/MoneyPrinterTurbo-Desktop-macos-arm64.zip) | 解压后打开 `MoneyPrinterTurbo.app`                        |
-| Windows（x64）                       | [下载 x64 ZIP](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest/download/MoneyPrinterTurbo-Desktop-windows-x64.zip)   | 解压整个包，双击 `MoneyPrinterTurbo.exe`                  |
-| Ubuntu 22.04（x64）                  | [下载 x64 ZIP](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest/download/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip)    | 用 `unzip` 解压，运行 `MoneyPrinterTurbo/bin/mpt-desktop` |
 
 ### 使用 AI Agent 生成视频
 
 如果你的 AI Agent 支持读取 Skill 文档并操作本地终端，可以直接发送下面这段话。Agent 会自动完成安装、配置和视频生成；只有缺少必要的 API Key 时才会向你询问，完成后会返回生成的视频文件路径。目前支持 macOS 和 Windows。
 
 ```text
-使用这个 Skill：https://raw.githubusercontent.com/harry0703/MoneyPrinterTurbo/main/docs/skill/SKILL.md
+使用当前仓库中的 docs/skill/SKILL.md。
 帮我生成一个主题为“人工智能如何改变普通人的日常生活”的视频。
 ```
 
 ### 在 Google Colab 中运行
 
-免去本地环境配置，点击直接在 Google Colab 中快速体验 MoneyPrinterTurbo
+将 Notebook 上传到 Google Colab 后即可运行。
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/harry0703/MoneyPrinterTurbo/blob/main/docs/MoneyPrinterTurbo.ipynb)
+[打开 Notebook](docs/MoneyPrinterTurbo.ipynb)
 
 ## 安装部署 📥
 
 ### 通过 pip 安装官方包
 
-官方 PyPI 包名为 **[mpt](https://pypi.org/project/mpt/)**，由 `harry0703` 维护。
+官方 PyPI 包名为 **[mpt](https://pypi.org/project/mpt/)**。
 PyPI 上名为 `MoneyPrinterTurbo` 的包由第三方维护。
 
 无需克隆仓库，需要 Python 3.11 或更高版本，推荐使用 Python 3.11。
@@ -434,7 +207,7 @@ WebUI 会自动打开浏览器。指定端口且不自动打开浏览器时，�
 #### ① 克隆代码
 
 ```shell
-git clone https://github.com/harry0703/MoneyPrinterTurbo.git
+git clone https://github.com/shaoshaui/MoneyPrinterTurbo.git
 ```
 
 #### ② 首次配置
@@ -461,7 +234,7 @@ cd MoneyPrinterTurbo
 docker compose -f docker-compose.release.yml up
 ```
 
-> 默认推荐使用 `docker-compose.release.yml`，它会直接拉取 GitHub Container Registry 上的预构建镜像：`ghcr.io/harry0703/moneyprinterturbo:latest`。
+> 默认推荐使用 `docker-compose.release.yml`，该文件会拉取预构建镜像。
 > 如果你需要本地重新构建镜像，可以继续使用 `docker compose up`。
 >
 > `docker compose up` 会按 Dockerfile 本地构建，默认使用中国大陆的 apt/PyPI 镜像源（`DOCKER_BUILD_MIRROR=china`）。在中国大陆以外地区，这些镜像源可能无法连接或非常缓慢，apt 步骤可能长时间卡住。此时请改用 Debian/PyPI 官方镜像源构建：
@@ -490,7 +263,7 @@ docker compose -f docker-compose.release.yml up
 推荐使用 [uv](https://docs.astral.sh/uv/) 管理 Python 环境和依赖。项目支持 Python 3.11 或更高版本，以下示例使用 Python 3.11。
 
 ```shell
-git clone https://github.com/harry0703/MoneyPrinterTurbo.git
+git clone https://github.com/shaoshaui/MoneyPrinterTurbo.git
 cd MoneyPrinterTurbo
 uv python install 3.11
 uv sync --frozen
@@ -695,11 +468,3 @@ Trying to load the model directly from the local cache, if it exists.
 解决方法：[查看如何从 Hugging Face 手动下载模型](#字幕生成)
 
 </details>
-
-## 反馈建议 📢
-
-- 可以提交 [issue](https://github.com/harry0703/MoneyPrinterTurbo/issues) 或者 [pull request](https://github.com/harry0703/MoneyPrinterTurbo/pulls)。
-
-## 许可证 📝
-
-点击查看 [`LICENSE`](LICENSE) 文件
